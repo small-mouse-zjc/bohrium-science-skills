@@ -39,7 +39,7 @@ FAMILY = {
         "examples": ["chart-example.json", "chart-example.csv"],
     },
     "deck": {
-        "scripts": ["deck_skill.py", "audit.py"],
+        "scripts": ["ingest.py", "deck_skill.py", "audit.py"],
         "refs": ["deck-schema.md", "deck-qc.md"],
         "examples": ["deck-example.json"],
     },
