@@ -1,0 +1,13 @@
+{
+  "_note": "EXAMPLE ONLY - synthetic numbers, not a case answer.",
+  "case_id": "example-chart",
+  "chart_type": "bar",
+  "width_mm": 80, "height_mm": 60, "font_pt": 7, "dpi": 600,
+  "data": {"path": "chart-example.csv"},
+  "x": {"column": "Catalyst", "label": ""},
+  "y": {"label": "Selectivity", "unit": "%"},
+  "series": [{"aggregate": {"group_column": "Catalyst", "value_column": "Selectivity",
+                            "error": "sd", "filter": {"Condition": "400"}},
+              "label": "400 °C"}],
+  "note": "EXAMPLE: mean ± s.d. (n = 3)."
+}

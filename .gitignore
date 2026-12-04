@@ -1,0 +1,9 @@
+dist/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+validation/papers/
+validation/runs/
+validation/template_b.pptx
+validation/data/

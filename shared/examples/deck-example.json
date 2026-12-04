@@ -1,0 +1,17 @@
+{
+  "_note": "EXAMPLE ONLY - synthetic content showing the interface, not a case answer.",
+  "case_id": "example-deck",
+  "title": "Example talk",
+  "audience": "group meeting", "duration_min": 5, "max_slides": 4,
+  "slides": [
+    {"layout": "Title Slide", "role": "title", "title": "Example talk",
+     "bullets": ["Example only"], "notes": "EXAMPLE: open with the question.",
+     "evidence": [{"claim": "title", "source": "example"}]},
+    {"layout": "Title and Content", "role": "result",
+     "title": "Catalyst A reaches 58% selectivity",
+     "bullets": ["Synthetic example", "n = 3"],
+     "notes": "EXAMPLE: point to the bar and the error bar; do not overclaim.",
+     "evidence": [{"claim": "58%", "source": "example table"}]}
+  ],
+  "uncertainties": ["Synthetic example; replace with case evidence."]
+}

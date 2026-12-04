@@ -1,0 +1,18 @@
+{
+  "_note": "EXAMPLE ONLY - synthetic content showing the interface, not a case answer.",
+  "case_id": "example-schematic",
+  "kind": "schematic",
+  "title": "Example: three-step workflow",
+  "canvas": {"width_mm": 120, "height_mm": 55, "dpi": 600, "font_pt": 7},
+  "panels": [{"id": "a", "label": "a"}],
+  "nodes": [
+    {"id": "n1", "label": "Pretreatment", "kind": "step", "source": {"page": 1, "quote": "example only"}},
+    {"id": "n2", "label": "Reaction", "kind": "step", "source": {"page": 1, "quote": "example only"}},
+    {"id": "n3", "label": "Analysis", "kind": "step", "source": {"page": 1, "quote": "example only"}}
+  ],
+  "edges": [
+    {"id": "e1", "from": "n1", "to": "n2", "type": "sequence", "source": {"page": 1, "quote": "example only"}},
+    {"id": "e2", "from": "n2", "to": "n3", "type": "sequence", "source": {"page": 1, "quote": "example only"}}
+  ],
+  "legends": [], "annotations": [], "uncertainties": ["Synthetic example; replace every element with case evidence."]
+}
