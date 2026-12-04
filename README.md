@@ -63,7 +63,7 @@ Each `dist/<slug>/` is self-contained: `SKILL.md`, `scripts/`, `references/`, `e
 ```bash
 # schematic
 python scripts/fig_skill.py build --plan plan.json --out out/
-python scripts/fig_skill.py check --out out/
+python scripts/fig_skill.py check --plan plan.json
 
 # chart
 python scripts/chart_skill.py inspect --data table.csv
