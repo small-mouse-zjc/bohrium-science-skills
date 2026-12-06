@@ -170,7 +170,7 @@ def plot_bar(ax, data, spec, fs, mapping):
                 ej = col_index(header, s["error_column"])
                 err = numeric(rows, ej)
         off = (si - (n - 1) / 2) * width
-        label = s.get("label", s["column"])
+        label = s.get("label") or s.get("column", "")
         if spec.get("stacked"):
             ax.bar(xpos, np.nan_to_num(vals), width=width * n, bottom=s.get("_bottom", 0),
                    color=s.get("color", PALETTE[si % len(PALETTE)]), label=label,
